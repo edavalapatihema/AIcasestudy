@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "support-chatbot-cli"
+version = "1.0.0"
+description = "AI-powered support chatbot with local LLM - no API keys required"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["chatbot", "rag", "llm", "support", "ai", "local"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+support-chatbot = "cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/support-chatbot"
+Repository = "https://github.com/yourusername/support-chatbot"

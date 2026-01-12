@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include requirements.txt
+include setup.sh
+include .env.example
+include populate_sample_data.py
+recursive-include data/kb_articles *.json
+exclude data/chroma_db/*
+exclude data/models/*
+global-exclude __pycache__
+global-exclude *.py[co]

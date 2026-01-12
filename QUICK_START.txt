@@ -1,0 +1,139 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         🤖 SUPPORT CHATBOT - QUICK START CARD 🤖              ║
+║                                                               ║
+║               100% Local | No API Keys | Free                 ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│ 📦 ONE-LINE INSTALL                                           │
+└───────────────────────────────────────────────────────────────┘
+
+  ./setup.sh
+
+  That's it! Script handles everything automatically.
+
+┌───────────────────────────────────────────────────────────────┐
+│ 🚀 MANUAL INSTALL (3 Steps)                                   │
+└───────────────────────────────────────────────────────────────┘
+
+  1. Install Ollama:
+     ──────────────
+     macOS:   brew install ollama
+     Linux:   curl -fsSL https://ollama.ai/install.sh | sh
+     Windows: https://ollama.ai/download
+
+  2. Download Model:
+     ───────────────
+     ollama serve                  # Terminal 1
+     ollama pull llama3.2          # Terminal 2 (2GB download)
+
+  3. Setup Python:
+     ─────────────
+     pip install -r requirements.txt
+     python cli.py init
+     python populate_sample_data.py
+
+┌───────────────────────────────────────────────────────────────┐
+│ 💬 START CHATTING                                             │
+└───────────────────────────────────────────────────────────────┘
+
+  Interactive Mode (Best for Demo):
+  ──────────────────────────────────
+  python cli.py ask --interactive
+
+  Single Question Mode:
+  ─────────────────────
+  python cli.py ask "How do I reset my password?"
+
+┌───────────────────────────────────────────────────────────────┐
+│ 📝 MANAGE KB ARTICLES                                         │
+└───────────────────────────────────────────────────────────────┘
+
+  python cli.py kb add              # Add new article
+  python cli.py kb list             # List all articles
+  python cli.py kb view KB-00000001 # View specific article
+  python cli.py search "password"   # Search KB
+
+┌───────────────────────────────────────────────────────────────┐
+│ 🎯 TRY THESE QUESTIONS                                        │
+└───────────────────────────────────────────────────────────────┘
+
+  ✓ "How do I reset my password?"
+  ✓ "I'm having billing issues"
+  ✓ "My mobile app won't start"
+  ✓ "How do I export my data?"
+  ✓ "What's the API rate limit?"
+  ✓ "How do I contact support?"
+
+┌───────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTATION                                              │
+└───────────────────────────────────────────────────────────────┘
+
+  README.md         → Full documentation
+  INSTALL.md        → Detailed setup guide
+  ARCHITECTURE.md   → Technical deep-dive
+  PROJECT_SUMMARY.md → Overview for recruiters
+
+┌───────────────────────────────────────────────────────────────┐
+│ 🛠️ TROUBLESHOOTING                                            │
+└───────────────────────────────────────────────────────────────┘
+
+  Problem: "Ollama not found"
+  Solution: Install Ollama first (see step 1 above)
+
+  Problem: "Model not found"
+  Solution: ollama pull llama3.2
+
+  Problem: "Connection refused"
+  Solution: Run 'ollama serve' in separate terminal
+
+  Problem: "Import errors"
+  Solution: pip install -r requirements.txt
+
+┌───────────────────────────────────────────────────────────────┐
+│ 💡 WHAT MAKES THIS SPECIAL                                    │
+└───────────────────────────────────────────────────────────────┘
+
+  ✅ Real RAG Implementation (not just string matching)
+  ✅ Vector Embeddings (semantic similarity search)
+  ✅ 100% Local (no API keys, no cloud, no costs)
+  ✅ Production Quality (modular, documented, tested)
+  ✅ Easy to Demo (works in 5 minutes)
+
+┌───────────────────────────────────────────────────────────────┐
+│ 📊 SYSTEM REQUIREMENTS                                        │
+└───────────────────────────────────────────────────────────────┘
+
+  Python:  3.8+
+  RAM:     4GB minimum (8GB recommended)
+  Disk:    ~5GB for models
+  OS:      macOS, Linux, Windows
+
+┌───────────────────────────────────────────────────────────────┐
+│ 🎓 SKILLS DEMONSTRATED                                        │
+└───────────────────────────────────────────────────────────────┘
+
+  • RAG Architecture         • Vector Search
+  • LLM Integration          • Semantic Embeddings  
+  • Python Development       • CLI Development
+  • API Design               • Documentation
+  • Testing & Validation     • System Design
+
+┌───────────────────────────────────────────────────────────────┐
+│ 📞 SUPPORT                                                    │
+└───────────────────────────────────────────────────────────────┘
+
+  GitHub Issues: [Your GitHub URL]
+  Email: [Your Email]
+  LinkedIn: [Your LinkedIn]
+
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         ⏱️ Total Setup Time: 5-10 minutes                     ║
+║         🎯 Ready to impress recruiters!                       ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Version 1.0 | January 2026 | No API Keys Required ✓
